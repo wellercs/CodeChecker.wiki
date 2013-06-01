@@ -1,10 +1,3 @@
-APPLICATION: CodeChecker
-AUTHOR: Chris Weller
-PUBLISHED: 2013/06/01
-PROJECT URL: http://codechecker.riaforge.org/
-GITHUB URL: https://github.com/wellercs/CodeChecker
-BLOG: http://cfweller.blogspot.com/
-
 INSTRUCTIONS
 ============
 
