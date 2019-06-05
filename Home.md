@@ -2,9 +2,6 @@
 
 This is now being maintained by Ortus - see fork here:  https://github.com/Ortus-Solutions/CodeChecker/
 
-
-CodeChecker
-
 INSTRUCTIONS
 ============
 
